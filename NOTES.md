@@ -458,3 +458,20 @@ day returns as new: 934 repositories that the 2026-10-25 index dated
 same when they return. Not fixed here: keeping the date across an absence
 needs a record of departed repositories, which is a change to what the
 repository stores and belongs in `docs/PIPELINE.md` first.
+
+## 2026-12-08
+
+The 03:23 UTC slot did not fire: by 08:13 UTC no run had started for
+2026-12-08 (the last scheduled runs started at 13:50 and 23:01 UTC on
+2026-12-07), so the census was dispatched by hand (run 48017538933) and this
+note reads the 2026-12-07 snapshot. The index grew from 53,931 to 55,941
+repositories over the seven days since 2026-11-30, with 300 to 443 arrivals
+and 41 to 93 departures a day after the 347 of 2026-11-30; on 2026-12-07,
+329 arrived, 41 left, 13 became abandoned and 7 were archived, and
+`churn.scope_changed` is false. Abandonment among eligible repositories eased
+from 27.6% to 27.3% and repositories without a licence file from 10.4% to
+10.2%, both within a slow drift rather than a step. Every snapshot this week
+is `partial` because between 1 and 14 slices returned one result fewer than
+`total_count` (11 slices and 11 repositories on 2026-12-07, several of them
+the same slices each day); that is a dozen repositories, not the thousand of
+October, and the cause is not established, so the check stays as it is.
