@@ -482,9 +482,9 @@ The 03:23 UTC slot did not fire for the second day running: by 08:13 UTC no
 run had started for 2026-12-09 (the two scheduled runs for 2026-12-08 started
 at 14:40 and 21:27 UTC, 11 and 12 hours after their slots), so the census was
 dispatched by hand (run 48258870809) and this note reads the 2026-12-08
-snapshot. Of the last ten scheduled runs only two started within two hours of
-a slot, which makes the 09:23 slot, not the 03:23 one, the earliest the
-schedule can be relied on. On 2026-12-08 the index reached 56,220
+snapshot. Of the last ten scheduled runs one started within two hours of its
+slot (04:33 UTC on 2026-12-04); the other nine started between 2 h 50 min and
+13 h 38 min late. On 2026-12-08 the index reached 56,220
 repositories: 346 arrived, 67 left, 17 became abandoned and 6 were archived,
 with `churn.scope_changed` false. Abandonment among eligible repositories held
 at 27.3% and repositories without a licence file at 10.2%; 12 slices again
