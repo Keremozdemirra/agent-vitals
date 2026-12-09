@@ -475,3 +475,18 @@ is `partial` because between 1 and 14 slices returned one result fewer than
 `total_count` (11 slices and 11 repositories on 2026-12-07, several of them
 the same slices each day); that is a dozen repositories, not the thousand of
 October, and the cause is not established, so the check stays as it is.
+
+## 2026-12-09
+
+The 03:23 UTC slot did not fire for the second day running: by 08:13 UTC no
+run had started for 2026-12-09 (the two scheduled runs for 2026-12-08 started
+at 14:40 and 21:27 UTC, 11 and 12 hours after their slots), so the census was
+dispatched by hand (run 48258870809) and this note reads the 2026-12-08
+snapshot. Of the last ten scheduled runs only two started within two hours of
+a slot, which makes the 09:23 slot, not the 03:23 one, the earliest the
+schedule can be relied on. On 2026-12-08 the index reached 56,220
+repositories: 346 arrived, 67 left, 17 became abandoned and 6 were archived,
+with `churn.scope_changed` false. Abandonment among eligible repositories held
+at 27.3% and repositories without a licence file at 10.2%; 12 slices again
+returned one result fewer than `total_count`, the same order as the week
+before.
