@@ -490,3 +490,17 @@ with `churn.scope_changed` false. Abandonment among eligible repositories held
 at 27.3% and repositories without a licence file at 10.2%; 12 slices again
 returned one result fewer than `total_count`, the same order as the week
 before.
+
+## 2026-12-10
+
+Today's census ran, but only because a run was late: the two scheduled runs
+after the 2026-12-09 slots were created at 17:00 UTC and at 00:12 UTC on
+2026-12-10, and the second, having crossed midnight, took today's snapshot at
+01:51 UTC. That is 15.8 hours after the previous snapshot instead of about 24,
+so the lower counts (234 arrivals against 409, 46 departures against 67) are
+mostly a shorter interval: scaled to 24 hours they are 356 and 70, inside the
+range of the past week. The index stands at 56,750 repositories with
+`churn.scope_changed` false, 8 became abandoned and 5 were archived;
+abandonment among eligible repositories is 27.2% and repositories without a
+licence file 10.1%, against 27.5% and 10.3% on 2026-12-03. Nothing else
+moved, and 10 slices again returned one result fewer than `total_count`.
