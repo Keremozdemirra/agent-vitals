@@ -504,3 +504,18 @@ range of the past week. The index stands at 56,750 repositories with
 abandonment among eligible repositories is 27.2% and repositories without a
 licence file 10.1%, against 27.5% and 10.3% on 2026-12-03. Nothing else
 moved, and 10 slices again returned one result fewer than `total_count`.
+
+## 2026-12-11
+
+Today's census ran at 02:44 UTC, before the 03:23 UTC slot, so it was again a
+late run from the day before; no run for today's own slot had started by 08:13
+UTC. The index reached 57,072 repositories with 424 arrivals and 102
+departures over 26.5 hours and `churn.scope_changed` false, but 54 of the
+departures reappear among the arrivals under another name (same creation date,
+same description, star count within 10% or 5 stars), 26 of them from a single
+account. Set aside, that leaves about 370 arrivals and 48 departures; the same
+match finds 14 to 34 pairs a day in the six days before, so the churn counts
+include renames and transfers every day and today more than usual. Another 13
+repositories became abandoned and 11 were archived, abandonment among eligible
+repositories is 27.1% against 27.5% on 2026-12-04, and 14 slices each returned
+one result fewer than `total_count`.
