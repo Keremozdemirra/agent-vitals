@@ -519,3 +519,15 @@ include renames and transfers every day and today more than usual. Another 13
 repositories became abandoned and 11 were archived, abandonment among eligible
 repositories is 27.1% against 27.5% on 2026-12-04, and 14 slices each returned
 one result fewer than `total_count`.
+
+## 2026-12-12
+
+Today's census ran on today's own 03:23 UTC slot, finishing at 04:08 UTC, the
+first on-slot run after two days of late carry-overs. The index reached 57,422
+repositories, net +350, with 398 arrivals and 48 departures over about 25.4
+hours and `churn.scope_changed` false; 15 departures reappear among the
+arrivals under another name by the same creation-date, description and star
+match used yesterday, the low end of the recent 14 to 54 range. Another 18
+repositories became abandoned and 6 were archived, abandonment among eligible
+repositories held at 27.1%, repositories with no licence file held at 10.1%,
+and 12 slices each returned one result fewer than `total_count`.
