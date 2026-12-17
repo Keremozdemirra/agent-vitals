@@ -582,3 +582,14 @@ repositories became abandoned and 13 were archived, abandonment among eligible
 repositories held at 27.0%, repositories with no licence file fell to 9.9% from
 10.0%, the first reading under 10% in `history.csv`, and 7 slices each returned
 one result fewer than `total_count`.
+
+## 2026-12-17
+
+The 03:23 UTC slot did not fire: by 08:12 UTC no run had started for
+2026-12-17 (the last scheduled runs started at 14:36 and 19:30 UTC on
+2026-12-16, after that day's snapshot was already taken), so the census was
+dispatched by hand (run 50007824811) and this note reads the 2026-12-16
+snapshot, already described above. Nothing in the data is new since that entry:
+58,632 repositories, abandonment among eligible repositories at 27.0%, no
+licence file at 9.9%, `churn.scope_changed` false, and the same 7 slices one
+result short of `total_count`. It is the first missed slot since 2026-12-09.
