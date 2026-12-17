@@ -592,4 +592,7 @@ dispatched by hand (run 50007824811) and this note reads the 2026-12-16
 snapshot, already described above. Nothing in the data is new since that entry:
 58,632 repositories, abandonment among eligible repositories at 27.0%, no
 licence file at 9.9%, `churn.scope_changed` false, and the same 7 slices one
-result short of `total_count`. It is the first missed slot since 2026-12-09.
+result short of `total_count`. It is the first morning since 2026-12-09 with
+no snapshot for the day by 08:00 UTC; on 2026-12-11, 12-13 and 12-14 the own
+slot also did not fire, but a late run from the day before had already taken
+the snapshot after midnight.
