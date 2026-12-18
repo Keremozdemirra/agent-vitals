@@ -596,3 +596,19 @@ result short of `total_count`. It is the first morning since 2026-12-09 with
 no snapshot for the day by 08:00 UTC; on 2026-12-11, 12-13 and 12-14 the own
 slot also did not fire, but a late run from the day before had already taken
 the snapshot after midnight.
+
+## 2026-12-18
+
+The 03:23 UTC slot did not fire for a second day running: by 08:12 UTC no run
+had started for 2026-12-18 (the two scheduled runs since yesterday's snapshot
+started at 10:07 and 15:53 UTC on 2026-12-17 and finished within 15 seconds,
+after the snapshot was already taken), so the census was dispatched by hand
+(run 50254732680) and this note reads the 2026-12-17 snapshot, taken by the
+hand-dispatched run at 09:59 UTC. The index reached 59,030 repositories, net
++398, with 485 arrivals and 87 departures over about 27.9 hours and
+`churn.scope_changed` false; 20 departures reappear among the arrivals under
+another name by the same creation-date and description match, and the one
+departure above 1,000 stars is not among them. Another 12 repositories became
+abandoned and 3 were archived, abandonment among eligible repositories fell to
+26.9% from 27.0%, repositories with no licence file held at 9.9%, and 6 slices
+each returned one result fewer than `total_count`.
