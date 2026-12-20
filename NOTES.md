@@ -628,3 +628,18 @@ including 3 of the 7 departures above 1,000 stars, and `netdata/netdata`
 abandoned and 6 were archived, 4 of them under one owner; abandonment among
 eligible repositories held at 26.9%, no licence file at 9.9%, and 9 slices
 each returned one result fewer than `total_count`.
+
+## 2026-12-20
+
+The 03:23 UTC slot did not fire for a fourth day running: by 08:13 UTC no run
+had started for 2026-12-20 (the one scheduled run since yesterday's snapshot
+started at 15:03 UTC on 2026-12-19, after the snapshot was already taken), so
+the census was dispatched by hand (run 50600514907) and this note reads the
+2026-12-19 snapshot, taken at 09:50 UTC. The index reached 59,612
+repositories, net +269, with 313 arrivals and 44 departures over about 23.8
+hours and `churn.scope_changed` false; 15 departures reappear among the
+arrivals under another name by the same creation-date and description match,
+and the one departure above 1,000 stars (2,990) is not among them. Another 7
+repositories became abandoned and 8 were archived; abandonment among eligible
+repositories held at 26.9%, repositories with no licence file fell to 9.8%
+from 9.9%, and 12 slices each returned one result fewer than `total_count`.
