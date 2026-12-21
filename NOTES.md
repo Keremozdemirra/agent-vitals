@@ -643,3 +643,19 @@ and the one departure above 1,000 stars (2,990) is not among them. Another 7
 repositories became abandoned and 8 were archived; abandonment among eligible
 repositories held at 26.9%, repositories with no licence file fell to 9.8%
 from 9.9%, and 12 slices each returned one result fewer than `total_count`.
+
+## 2026-12-21
+
+The 03:23 UTC slot did not fire for a fifth day running: by 08:13 UTC no run
+had started for 2026-12-21 (the one scheduled run since yesterday's snapshot
+started at 15:19 UTC on 2026-12-20, after the snapshot was already taken), so
+the census was dispatched by hand (run 50757960243) and this note reads the
+2026-12-20 snapshot, taken at 09:54 UTC. The index reached 59,852
+repositories, net +240, with 289 arrivals and 49 departures over about 24.1
+hours and `churn.scope_changed` false; 19 departures reappear among the
+arrivals under another name by the same creation-date and description match,
+and the one departure above 1,000 stars (`ZSeven-W/openpencil`, 7,668 stars)
+is not among them. Another 15 repositories became abandoned and 5 were
+archived; abandonment among eligible repositories fell to 26.8% from 26.9%,
+repositories with no licence file held at 9.8%, and 8 slices each returned one
+result fewer than `total_count`.
