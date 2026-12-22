@@ -659,3 +659,20 @@ is not among them. Another 15 repositories became abandoned and 5 were
 archived; abandonment among eligible repositories fell to 26.8% from 26.9%,
 repositories with no licence file held at 9.8%, and 8 slices each returned one
 result fewer than `total_count`.
+
+## 2026-12-22
+
+The 03:23 UTC slot did not fire for a sixth day running: by 08:13 UTC no run
+had started for 2026-12-22 (the two scheduled runs since yesterday's snapshot
+started at 10:53 and 19:13 UTC on 2026-12-21, after the snapshot was already
+taken), so the census was dispatched by hand (run 51008258660) and this note
+reads the 2026-12-21 snapshot, taken at 10:06 UTC. The index passed 60,000 for
+the first time at 60,234 repositories, net +382, with 457 arrivals and 75
+departures over about 24.2 hours and `churn.scope_changed` false; 37
+departures reappear among the arrivals under another name by the same
+creation-date and description match, including 2 of the 3 departures above
+1,000 stars, and `zzet/gortex` (2,982 stars) is the one that does not. Another
+4 repositories became abandoned and 9 were archived; abandonment among
+eligible repositories fell to 26.7% from 26.8%, repositories with no licence
+file held at 9.8%, licences GitHub cannot identify rose to 8.2% from 8.0%, and
+6 slices each returned one result fewer than `total_count`.
