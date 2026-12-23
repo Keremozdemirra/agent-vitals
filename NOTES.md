@@ -676,3 +676,23 @@ creation-date and description match, including 2 of the 3 departures above
 eligible repositories fell to 26.7% from 26.8%, repositories with no licence
 file held at 9.8%, licences GitHub cannot identify rose to 8.2% from 8.0%, and
 6 slices each returned one result fewer than `total_count`.
+
+## 2026-12-23
+
+The 03:23 UTC slot did not fire for a seventh day running: by 08:14 UTC no run
+had started for 2026-12-23 (the two scheduled runs since yesterday's snapshot
+started at 10:29 and 16:58 UTC on 2026-12-22, after the snapshot was already
+taken), so the census was dispatched by hand (run 51284158191) and this note
+reads the 2026-12-22 snapshot, taken at 10:01 UTC. The index reached 60,464
+repositories, net +230, with 388 arrivals and 158 departures over about 23.9
+hours and `churn.scope_changed` false; the departures are the most since
+2026-11-30, and 69 of them are one block: repositories under 69 different
+owners, all created on 2026-12-21, all with 70 stars and no forks, which
+entered the index in that day's snapshot and were gone from the next. They
+also account for 69 of the 457 arrivals reported for 2026-12-21. Of the other
+89 departures, 26 reappear among the arrivals under another name by the same
+creation-date and description match, and neither of the 2 above 1,000 stars
+does. Another 19 repositories became abandoned and 8 were archived;
+abandonment among eligible repositories held at 26.7%, repositories with no
+licence file fell to 9.7% from 9.8%, and 9 slices each returned one result
+fewer than `total_count`.
