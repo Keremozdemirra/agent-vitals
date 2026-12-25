@@ -11,23 +11,23 @@ GitHub metadata, and keeps the answers as a time series:
 2. How much of it carries a licence you could actually use at work?
 3. What appeared, and what went quiet, since yesterday?
 
-## 2026-12-24
+## 2026-12-25
 
-- **61,160 repositories** across 13 topic queries in 2 tiers: **mcp** (26,408, 2+ stars), **agents** (34,752, 10+ stars).
+- **61,465 repositories** across 13 topic queries in 2 tiers: **mcp** (26,574, 2+ stars), **agents** (34,891, 10+ stars).
 - **49.8%** pushed in the last 30 days.
-- **5,909 (9.7%) have no licence file at all**, which leaves them under exclusive copyright by default: no permission to use, copy or modify them, whatever the README suggests. A further 5,062 (8.3%) carry a licence GitHub cannot map to a standard identifier. Those are licensed, just not in a way a procurement review waves through.
-- Only 12,286 of these repositories are even a year old. Among those, **26.6% have not been pushed since**. The headline 5.4% across the whole index is an artefact of how young this ecosystem is.
-- Churn since the previous run: **+452 new**, **-123 gone**.
+- **5,904 (9.6%) have no licence file at all**, which leaves them under exclusive copyright by default: no permission to use, copy or modify them, whatever the README suggests. A further 5,081 (8.3%) carry a licence GitHub cannot map to a standard identifier. Those are licensed, just not in a way a procurement review waves through.
+- Only 12,345 of these repositories are even a year old. Among those, **26.6% have not been pushed since**. The headline 5.3% across the whole index is an artefact of how young this ecosystem is.
+- Churn since the previous run: **+392 new**, **-87 gone**.
 
 ### Maintenance status
 
 | Status | Repositories | Share | Meaning |
 | --- | ---: | ---: | --- |
-| active | 30,430 | 49.8% | pushed within 30 days |
-| slowing | 11,033 | 18.0% | 31-90 days |
-| stale | 15,259 | 24.9% | 91-365 days |
-| abandoned | 3,274 | 5.4% | no push in over a year |
-| archived | 1,164 | 1.9% | archived by its owner |
+| active | 30,633 | 49.8% | pushed within 30 days |
+| slowing | 11,067 | 18.0% | 31-90 days |
+| stale | 15,305 | 24.9% | 91-365 days |
+| abandoned | 3,283 | 5.3% | no push in over a year |
+| archived | 1,177 | 1.9% | archived by its owner |
 
 ### Licences
 
@@ -37,16 +37,16 @@ it to a standard identifier.
 
 | Licence | Repositories | Share |
 | --- | ---: | ---: |
-| MIT | 35,906 | 58.7% |
-| Apache-2.0 | 9,694 | 15.9% |
-| no licence file | 5,909 | 9.7% |
-| licence GitHub cannot identify | 5,062 | 8.3% |
-| AGPL-3.0 | 2,133 | 3.5% |
-| GPL-3.0 | 1,184 | 1.9% |
-| CC0-1.0 | 291 | 0.5% |
+| MIT | 36,107 | 58.7% |
+| Apache-2.0 | 9,747 | 15.9% |
+| no licence file | 5,904 | 9.6% |
+| licence GitHub cannot identify | 5,081 | 8.3% |
+| AGPL-3.0 | 2,150 | 3.5% |
+| GPL-3.0 | 1,194 | 1.9% |
+| CC0-1.0 | 293 | 0.5% |
 | BSD-3-Clause | 167 | 0.3% |
-| MPL-2.0 | 149 | 0.2% |
-| CC-BY-4.0 | 139 | 0.2% |
+| MPL-2.0 | 150 | 0.2% |
+| CC-BY-4.0 | 141 | 0.2% |
 
 ### Most-starred, still maintained
 
@@ -54,31 +54,31 @@ Ranked by stars, restricted to repositories pushed within the last 30 days.
 
 | Repository | Stars | Licence | Last push | Description |
 | --- | ---: | --- | --- | --- |
-| [morluto/rea](https://github.com/morluto/rea) | 509,362 | MIT | 2026-12-24 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discor |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 327,639 | MIT | 2026-12-23 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first dev |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 299,593 | MIT | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 275,850 | non-standard | 2026-12-24 | The agent that grows with you |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,570 | AGPL-3.0 | 2026-12-24 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 219,058 | MIT | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215,298 | non-standard | 2026-12-24 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code,  |
-| [anthropics/skills](https://github.com/anthropics/skills) | 211,471 | **no licence file** | 2026-12-22 | Public repository for Agent Skills |
-| [stablyai/orca](https://github.com/stablyai/orca) | 209,370 | MIT | 2026-12-24 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available o |
-| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,704 | non-standard | 2026-12-24 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform  |
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 169,029 | MIT | 2026-12-24 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 164,498 | Apache-2.0 | 2026-12-23 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphif |
-| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 163,681 | MIT | 2026-12-23 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only |
-| [langgenius/dify](https://github.com/langgenius/dify) | 163,638 | non-standard | 2026-12-24 | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. De |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 161,913 | non-standard | 2026-12-24 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,980 | Apache-2.0 | 2026-12-24 | 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,136 | MIT | 2026-12-24 | The agent engineering platform. |
-| [garrytan/gstack](https://github.com/garrytan/gstack) | 145,596 | MIT | 2026-12-24 | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own ev |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 133,086 | MIT | 2026-12-24 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of gen |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 130,365 | Apache-2.0 | 2026-12-24 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, cat |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 128,523 | Apache-2.0 | 2026-12-23 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller to |
-| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126,554 | MIT | 2026-12-23 | Production-grade engineering skills for AI coding agents. |
-| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,248 | MIT | 2026-12-21 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 124,053 | MIT | 2026-12-24 | The open-source app everyone uses to manage agents at work |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124,002 | Apache-2.0 | 2026-12-24 | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, comp |
+| [morluto/rea](https://github.com/morluto/rea) | 510,335 | MIT | 2026-12-25 | Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discor |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | 328,424 | MIT | 2026-12-23 | The agent harness performance optimization system. Skills, instincts, memory, security, and research-first dev |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | 300,105 | MIT | 2026-12-23 | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | 276,093 | non-standard | 2026-12-25 | The agent that grows with you |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 223,861 | AGPL-3.0 | 2026-12-25 | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 219,505 | MIT | 2026-12-14 | Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | 215,486 | non-standard | 2026-12-25 | Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code,  |
+| [stablyai/orca](https://github.com/stablyai/orca) | 212,448 | MIT | 2026-12-25 | Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available o |
+| [anthropics/skills](https://github.com/anthropics/skills) | 212,117 | **no licence file** | 2026-12-22 | Public repository for Agent Skills |
+| [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | 188,726 | non-standard | 2026-12-25 | AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform  |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 170,957 | MIT | 2026-12-25 | An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 164,792 | Apache-2.0 | 2026-12-23 | Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphif |
+| [farion1231/cc-switch](https://github.com/farion1231/cc-switch) | 163,969 | MIT | 2026-12-25 | A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only |
+| [langgenius/dify](https://github.com/langgenius/dify) | 163,697 | non-standard | 2026-12-25 | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. De |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 162,029 | non-standard | 2026-12-25 | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) | 159,991 | Apache-2.0 | 2026-12-24 | 从 Java 面试到后端 + AI 全栈开发，覆盖 Java、Go、Python、计算机基础、数据库、分布式、高并发、系统设计、AI 应用开发和 AI 编程。 |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | 151,174 | MIT | 2026-12-25 | The agent engineering platform. |
+| [garrytan/gstack](https://github.com/garrytan/gstack) | 145,737 | MIT | 2026-12-25 | Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own ev |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 133,416 | MIT | 2026-12-25 | Agent skills that give coding agents taste: art direction, reference images and a browser check instead of gen |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 130,772 | Apache-2.0 | 2026-12-25 | The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, cat |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 128,671 | Apache-2.0 | 2026-12-23 | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller to |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 126,683 | MIT | 2026-12-23 | Production-grade engineering skills for AI coding agents. |
+| [browser-use/browser-use](https://github.com/browser-use/browser-use) | 124,312 | MIT | 2026-12-25 | Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7. |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 124,274 | MIT | 2026-12-25 | The open-source app everyone uses to manage agents at work |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 124,085 | Apache-2.0 | 2026-12-25 | Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, comp |
 
 ### Popular but unmaintained
 
@@ -87,26 +87,26 @@ curated lists long after anyone stopped answering issues.
 
 | Repository | Stars | Last push | Days |
 | --- | ---: | --- | ---: |
-| [TransformerOptimus/SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | 17,759 | 2025-01-22 | 701 |
-| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,938 | 2025-10-03 | 447 |
-| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12,040 | 2025-11-24 | 395 |
-| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8,286 | 2025-02-10 | 682 |
-| [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | 7,132 | 2025-07-13 | 529 |
-| [aiwaves-cn/agents](https://github.com/aiwaves-cn/agents) | 5,964 | 2024-09-26 | 819 |
-| [GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) | 5,006 | 2025-10-13 | 437 |
-| [panaversity/learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) | 4,422 | 2025-10-26 | 424 |
-| [httprunner/httprunner](https://github.com/httprunner/httprunner) | 4,304 | 2025-12-11 | 378 |
-| [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | 3,589 | 2025-04-23 | 610 |
-| [zhaoyingjun/chatbot](https://github.com/zhaoyingjun/chatbot) | 3,571 | 2025-10-09 | 441 |
-| [flydelabs/flyde](https://github.com/flydelabs/flyde) | 3,508 | 2025-07-27 | 515 |
-| [wquguru/nof0](https://github.com/wquguru/nof0) | 2,763 | 2025-12-07 | 382 |
-| [BAAI-Agents/Cradle](https://github.com/BAAI-Agents/Cradle) | 2,620 | 2024-11-07 | 777 |
-| [semanser/codel](https://github.com/semanser/codel) | 2,476 | 2024-04-29 | 969 |
-| [dot-agent/nextpy](https://github.com/dot-agent/nextpy) | 2,346 | 2024-05-01 | 967 |
-| [trypromptly/LLMStack](https://github.com/trypromptly/LLMStack) | 2,305 | 2024-12-11 | 743 |
-| [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) | 2,200 | 2025-04-22 | 611 |
-| [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) | 2,154 | 2025-08-21 | 490 |
-| [SqueezeAILab/LLMCompiler](https://github.com/SqueezeAILab/LLMCompiler) | 1,905 | 2024-07-10 | 897 |
+| [TransformerOptimus/SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | 17,760 | 2025-01-22 | 702 |
+| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,937 | 2025-10-03 | 448 |
+| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12,038 | 2025-11-24 | 396 |
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8,290 | 2025-02-10 | 683 |
+| [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | 7,136 | 2025-07-13 | 530 |
+| [aiwaves-cn/agents](https://github.com/aiwaves-cn/agents) | 5,964 | 2024-09-26 | 820 |
+| [GaiaNet-AI/gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) | 5,005 | 2025-10-13 | 438 |
+| [panaversity/learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) | 4,422 | 2025-10-26 | 425 |
+| [httprunner/httprunner](https://github.com/httprunner/httprunner) | 4,304 | 2025-12-11 | 379 |
+| [liaokongVFX/MCP-Chinese-Getting-Started-Guide](https://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide) | 3,589 | 2025-04-23 | 611 |
+| [zhaoyingjun/chatbot](https://github.com/zhaoyingjun/chatbot) | 3,571 | 2025-10-09 | 442 |
+| [flydelabs/flyde](https://github.com/flydelabs/flyde) | 3,508 | 2025-07-27 | 516 |
+| [wquguru/nof0](https://github.com/wquguru/nof0) | 2,763 | 2025-12-07 | 383 |
+| [BAAI-Agents/Cradle](https://github.com/BAAI-Agents/Cradle) | 2,619 | 2024-11-07 | 778 |
+| [semanser/codel](https://github.com/semanser/codel) | 2,476 | 2024-04-29 | 970 |
+| [dot-agent/nextpy](https://github.com/dot-agent/nextpy) | 2,346 | 2024-05-01 | 968 |
+| [trypromptly/LLMStack](https://github.com/trypromptly/LLMStack) | 2,308 | 2024-12-11 | 744 |
+| [chongdashu/unreal-mcp](https://github.com/chongdashu/unreal-mcp) | 2,204 | 2025-04-22 | 612 |
+| [cjo4m06/mcp-shrimp-task-manager](https://github.com/cjo4m06/mcp-shrimp-task-manager) | 2,154 | 2025-08-21 | 491 |
+| [SqueezeAILab/LLMCompiler](https://github.com/SqueezeAILab/LLMCompiler) | 1,905 | 2024-07-10 | 898 |
 
 ### Quiet, permissive, still asked about
 
@@ -116,26 +116,26 @@ stands. The list reads a date, a star count and a licence field; it does not jud
 
 | Repository | Stars | Open issues | Licence | Last push |
 | --- | ---: | ---: | --- | --- |
-| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,601 | 490 | Apache-2.0 | 2026-10-09 |
-| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,870 | 738 | MIT | 2026-11-12 |
-| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | 18,295 | 140 | Apache-2.0 | 2026-12-22 |
-| [TransformerOptimus/SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | 17,759 | 271 | MIT | 2025-01-22 |
-| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,938 | 72 | MIT | 2025-10-03 |
-| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12,040 | 182 | MIT | 2025-11-24 |
-| [bytebot-ai/bytebot](https://github.com/bytebot-ai/bytebot) | 11,089 | 73 | Apache-2.0 | 2025-09-12 |
-| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8,286 | 87 | MIT | 2025-02-10 |
-| [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | 7,132 | 286 | MIT | 2025-07-13 |
-| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6,540 | 103 | MIT | 2026-06-05 |
-| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) | 6,152 | 53 | MIT | 2026-03-23 |
+| [bytedance/UI-TARS-desktop](https://github.com/bytedance/UI-TARS-desktop) | 39,600 | 490 | Apache-2.0 | 2026-10-09 |
+| [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix) | 35,864 | 738 | MIT | 2026-11-12 |
+| [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) | 18,294 | 140 | Apache-2.0 | 2026-12-22 |
+| [TransformerOptimus/SuperAGI](https://github.com/TransformerOptimus/SuperAGI) | 17,760 | 270 | MIT | 2025-01-22 |
+| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15,937 | 72 | MIT | 2025-10-03 |
+| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12,038 | 181 | MIT | 2025-11-24 |
+| [bytebot-ai/bytebot](https://github.com/bytebot-ai/bytebot) | 11,090 | 73 | Apache-2.0 | 2025-09-12 |
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8,290 | 86 | MIT | 2025-02-10 |
+| [lharries/whatsapp-mcp](https://github.com/lharries/whatsapp-mcp) | 7,136 | 286 | MIT | 2025-07-13 |
+| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6,539 | 103 | MIT | 2026-06-05 |
+| [microsoft/TaskWeaver](https://github.com/microsoft/TaskWeaver) | 6,153 | 53 | MIT | 2026-03-23 |
 | [aiwaves-cn/agents](https://github.com/aiwaves-cn/agents) | 5,964 | 68 | Apache-2.0 | 2024-09-26 |
-| [Klavis-AI/klavis](https://github.com/Klavis-AI/klavis) | 5,822 | 305 | Apache-2.0 | 2026-11-05 |
-| [aipotheosis-labs/aci](https://github.com/aipotheosis-labs/aci) | 4,948 | 79 | Apache-2.0 | 2026-12-01 |
+| [Klavis-AI/klavis](https://github.com/Klavis-AI/klavis) | 5,823 | 305 | Apache-2.0 | 2026-11-05 |
+| [aipotheosis-labs/aci](https://github.com/aipotheosis-labs/aci) | 4,947 | 79 | Apache-2.0 | 2026-12-01 |
 | [panaversity/learn-agentic-ai](https://github.com/panaversity/learn-agentic-ai) | 4,422 | 60 | MIT | 2025-10-26 |
 | [httprunner/httprunner](https://github.com/httprunner/httprunner) | 4,304 | 508 | Apache-2.0 | 2025-12-11 |
-| [abhi1693/openclaw-mission-control](https://github.com/abhi1693/openclaw-mission-control) | 4,094 | 85 | MIT | 2026-08-06 |
+| [abhi1693/openclaw-mission-control](https://github.com/abhi1693/openclaw-mission-control) | 4,095 | 85 | MIT | 2026-08-06 |
 | [memodb-io/Acontext](https://github.com/memodb-io/Acontext) | 3,692 | 15 | Apache-2.0 | 2026-10-24 |
 | [browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | 3,396 | 49 | Apache-2.0 | 2026-07-20 |
-| [nexu-io/nexu](https://github.com/nexu-io/nexu) | 3,298 | 253 | MIT | 2026-04-26 |
+| [nexu-io/nexu](https://github.com/nexu-io/nexu) | 3,296 | 253 | MIT | 2026-04-26 |
 
 ### Busy, permissive, with open work
 
@@ -144,32 +144,31 @@ open issues: maintained, wanted, and short of hands. Ranked by open issues.
 
 | Repository | Open issues | Stars | Licence | Last push |
 | --- | ---: | ---: | --- | --- |
-| [stablyai/orca](https://github.com/stablyai/orca) | 14,418 | 209,370 | MIT | 2026-12-24 |
-| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 8,579 | 99,542 | MIT | 2026-12-23 |
-| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 7,802 | 22,812 | Apache-2.0 | 2026-12-24 |
-| [yetone/magpie](https://github.com/yetone/magpie) | 7,652 | 51,813 | MIT | 2026-12-24 |
-| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 6,931 | 124,053 | MIT | 2026-12-24 |
-| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 6,899 | 6,594 | MIT | 2026-12-23 |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 4,302 | 110,223 | MIT | 2026-12-24 |
-| [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 3,911 | 5,518 | Apache-2.0 | 2026-12-24 |
-| [makecindy/cindy](https://github.com/makecindy/cindy) | 3,220 | 11,488 | Apache-2.0 | 2026-12-24 |
-| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 3,141 | 21,904 | MIT | 2026-12-24 |
-| [decolua/9router](https://github.com/decolua/9router) | 3,123 | 33,641 | MIT | 2026-12-22 |
-| [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 2,923 | 11,923 | Apache-2.0 | 2026-12-24 |
-| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 2,662 | 31,551 | Apache-2.0 | 2026-12-24 |
-| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 2,568 | 16,158 | Apache-2.0 | 2026-12-24 |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 2,480 | 42,130 | MIT | 2026-12-23 |
-| [t8y2/dbx](https://github.com/t8y2/dbx) | 2,262 | 34,485 | Apache-2.0 | 2026-12-24 |
-| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 2,169 | 41,901 | MIT | 2026-12-24 |
-| [agno-agi/agno](https://github.com/agno-agi/agno) | 2,167 | 43,613 | Apache-2.0 | 2026-12-23 |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 2,159 | 1,388 | Apache-2.0 | 2026-12-24 |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 2,060 | 164,498 | Apache-2.0 | 2026-12-23 |
+| [stablyai/orca](https://github.com/stablyai/orca) | 14,298 | 212,448 | MIT | 2026-12-25 |
+| [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | 8,728 | 99,573 | MIT | 2026-12-23 |
+| [tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) | 8,137 | 22,917 | Apache-2.0 | 2026-12-25 |
+| [yetone/magpie](https://github.com/yetone/magpie) | 7,715 | 52,153 | MIT | 2026-12-25 |
+| [punkpeye/awesome-remote-mcp-servers](https://github.com/punkpeye/awesome-remote-mcp-servers) | 7,065 | 6,691 | MIT | 2026-12-24 |
+| [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | 6,942 | 124,274 | MIT | 2026-12-25 |
+| [kirodotdev/KiroCrew](https://github.com/kirodotdev/KiroCrew) | 4,118 | 5,534 | Apache-2.0 | 2026-12-25 |
+| [makecindy/cindy](https://github.com/makecindy/cindy) | 3,211 | 11,555 | Apache-2.0 | 2026-12-25 |
+| [decolua/9router](https://github.com/decolua/9router) | 3,136 | 33,667 | MIT | 2026-12-22 |
+| [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | 3,124 | 21,934 | MIT | 2026-12-25 |
+| [omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent) | 2,974 | 11,935 | Apache-2.0 | 2026-12-25 |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 2,729 | 111,508 | MIT | 2026-12-25 |
+| [OrchestratorInc/agent-orchestrator](https://github.com/OrchestratorInc/agent-orchestrator) | 2,615 | 16,187 | Apache-2.0 | 2026-12-25 |
+| [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | 2,591 | 31,577 | Apache-2.0 | 2026-12-25 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 2,522 | 43,196 | MIT | 2026-12-25 |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | 2,489 | 1,412 | Apache-2.0 | 2026-12-25 |
+| [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi) | 2,304 | 41,962 | MIT | 2026-12-25 |
+| [t8y2/dbx](https://github.com/t8y2/dbx) | 2,299 | 34,591 | Apache-2.0 | 2026-12-25 |
+| [agno-agi/agno](https://github.com/agno-agi/agno) | 2,180 | 43,620 | Apache-2.0 | 2026-12-24 |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 2,069 | 164,792 | Apache-2.0 | 2026-12-23 |
 
 ### Trend
 
 | Date | Repositories | Active | Abandoned | No licence file | New |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-11 | 57,072 | 27,849 | 3,127 | 5,757 | +424 |
 | 2026-12-12 | 57,422 | 28,013 | 3,142 | 5,781 | +398 |
 | 2026-12-13 | 57,662 | 28,056 | 3,154 | 5,789 | +288 |
 | 2026-12-14 | 57,965 | 28,191 | 3,161 | 5,807 | +349 |
@@ -183,6 +182,7 @@ open issues: maintained, wanted, and short of hands. Ranked by open issues.
 | 2026-12-22 | 60,464 | 29,763 | 3,248 | 5,894 | +388 |
 | 2026-12-23 | 60,831 | 30,141 | 3,259 | 5,912 | +440 |
 | 2026-12-24 | 61,160 | 30,430 | 3,274 | 5,909 | +452 |
+| 2026-12-25 | 61,465 | 30,633 | 3,283 | 5,904 | +392 |
 
 ## Ask it from an agent
 
@@ -282,4 +282,4 @@ index, open an issue and it will be removed from the next run.
 
 ---
 
-_Regenerated automatically. Last run: 2026-12-24T09:57:25+00:00 · status: partial._
+_Regenerated automatically. Last run: 2026-12-25T11:02:59+00:00 · status: partial._
