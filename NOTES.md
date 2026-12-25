@@ -713,3 +713,22 @@ name. Another 11 repositories became abandoned and 9 were archived; abandonment
 among eligible repositories held at 26.7%, repositories with no licence file
 held at 9.7%, licences GitHub cannot identify rose to 8.3% from 8.2%, and 10
 slices each returned one result fewer than `total_count`.
+
+## 2026-12-25
+
+The 03:23 UTC slot did not fire for a ninth day running: by 09:12 UTC no run
+had started for 2026-12-25 (the two scheduled runs since yesterday's snapshot
+started at 10:41 and 16:37 UTC on 2026-12-24, after the snapshot was already
+taken), so the census was dispatched by hand (run 51760941512) and this note
+reads the 2026-12-24 snapshot, taken at 09:57 UTC. The index reached 61,160
+repositories, net +329, with 452 arrivals and 123 departures over about 23.9
+hours and `churn.scope_changed` false; 42 of the departures share one of three
+creation dates (19 from 2026-12-15, 12 from 2026-12-01, 11 from 2026-09-21),
+and 21 others reappear among the arrivals under another name by the same
+creation-date and description match. One departure had more than 1,000 stars,
+`bouob/tickets_hunter` (1,139), with no match among the arrivals; the dataset
+does not record why a repository leaves. Another 17 repositories became
+abandoned and 7 were archived; abandonment among eligible repositories fell to
+26.6% from 26.7%, repositories with no licence file held at 9.7%, licences
+GitHub cannot identify held at 8.3%, and 9 slices each returned one result
+fewer than `total_count`.
