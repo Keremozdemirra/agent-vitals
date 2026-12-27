@@ -748,3 +748,22 @@ creation-date and description match, and none had 1,000 stars or more. Another
 eligible repositories held at 26.6%. Repositories with no licence file fell to
 9.6% from 9.7% (5,904 from 5,909), licences GitHub cannot identify held at
 8.3%, and 10 slices each returned one result fewer than `total_count`.
+
+## 2026-12-27
+
+The 03:23 UTC slot did not fire for an eleventh day running: by 08:12 UTC no
+run had started for 2026-12-27 (the two scheduled runs on 2026-12-26 were
+created at 10:19 and 15:45 UTC, after the dispatched census had already covered
+the day), so the census was dispatched by hand (run 52079822600) and this note
+reads the 2026-12-26 snapshot, taken at 09:59 UTC. The index reached 61,767
+repositories, net +302, with 349 arrivals and 47 departures over about 22.9
+hours and `churn.scope_changed` false; both counts are the lowest of the last
+seven snapshots, and 16 of the departures reappear among the arrivals under
+another name by the same creation-date and description match. Two departures
+had more than 1,000 stars, `inkeep/agents` (1,519) and
+`xingrui7878-crypto/LokoSpace-AI-Desktop` (1,489), neither with a match among
+the arrivals; the dataset does not record why a repository leaves. Another 9
+repositories became abandoned and 6 were archived; abandonment among eligible
+repositories fell to 26.5% from 26.6%, repositories with no licence file held
+at 9.6%, licences GitHub cannot identify held at 8.3%, and 7 slices each
+returned one result fewer than `total_count`.
