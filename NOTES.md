@@ -757,7 +757,7 @@ created at 10:19 and 15:45 UTC, after the dispatched census had already covered
 the day), so the census was dispatched by hand (run 52079822600) and this note
 reads the 2026-12-26 snapshot, taken at 09:59 UTC. The index reached 61,767
 repositories, net +302, with 349 arrivals and 47 departures over about 22.9
-hours and `churn.scope_changed` false; both counts are the lowest of the last
+hours and `churn.scope_changed` false; departures are the lowest of the last
 seven snapshots, and 16 of the departures reappear among the arrivals under
 another name by the same creation-date and description match. Two departures
 had more than 1,000 stars, `inkeep/agents` (1,519) and
