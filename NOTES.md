@@ -767,3 +767,22 @@ repositories became abandoned and 6 were archived; abandonment among eligible
 repositories fell to 26.5% from 26.6%, repositories with no licence file held
 at 9.6%, licences GitHub cannot identify held at 8.3%, and 7 slices each
 returned one result fewer than `total_count`.
+
+## 2026-12-28
+
+The 03:23 UTC slot did not fire for a twelfth day running: by 08:13 UTC no run
+had started for 2026-12-28 (the two scheduled runs on 2026-12-27 were created
+at 10:30 and 16:21 UTC), so the census was dispatched by hand (run
+52254536923) and this note reads the 2026-12-27 snapshot, taken at 09:53 UTC.
+The index reached 62,095 repositories, net +328, with 393 arrivals and 65
+departures over about 23.9 hours and `churn.scope_changed` false; 20 of the
+departures reappear among the arrivals under another name by the same
+creation-date and description match. Two departures had more than 1,000 stars:
+`collabs-inc/collab-public` (3,090), which that match misses although
+`collabs-inc/collab-canvas` arrived with the same creation date and star
+count, and `deepcoldy/botmux` (2,532), with no counterpart among the arrivals;
+the dataset does not record why a repository leaves. Another 9 repositories
+became abandoned and 10 were archived; abandonment among eligible repositories
+fell to 26.4% from 26.5%, repositories with no licence file fell to 9.5% from
+9.6% with the count unchanged at 5,920, licences GitHub cannot identify held
+at 8.3%, and 10 slices each returned one result fewer than `total_count`.
