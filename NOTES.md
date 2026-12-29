@@ -786,3 +786,21 @@ became abandoned and 10 were archived; abandonment among eligible repositories
 fell to 26.4% from 26.5%, repositories with no licence file fell to 9.5% from
 9.6% with the count unchanged at 5,920, licences GitHub cannot identify held
 at 8.3%, and 10 slices each returned one result fewer than `total_count`.
+
+## 2026-12-29
+
+The 03:23 UTC slot did not fire for a thirteenth day running: by 08:13 UTC no
+run had started for 2026-12-29 (the two scheduled runs on 2026-12-28 were
+created at 11:53 and 20:10 UTC), so the census was dispatched by hand (run
+52479553674) and this note reads the 2026-12-28 snapshot, taken at 09:57 UTC.
+The index reached 62,524 repositories, net +429, with 500 arrivals and 71
+departures over about 24.1 hours and `churn.scope_changed` false; arrivals are
+the most since 518 on 2026-12-15, 208 of them were created in the last 30
+days, and 27 of the departures reappear among the arrivals under another name
+by the same creation-date and description match. No departure had more than
+1,000 stars; the largest, `lynote-ai/ai-study-agent` (517), is missed by that
+match although `lynote-ai/ai-study-guide-maker` arrived with the same creation
+date and 519 stars. Another 14 repositories became abandoned and 8 were
+archived; abandonment among eligible repositories held at 26.4%, repositories
+with no licence file held at 9.5%, licences GitHub cannot identify held at
+8.3%, and 9 slices each returned one result fewer than `total_count`.
