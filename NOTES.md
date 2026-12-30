@@ -804,3 +804,21 @@ date and 519 stars. Another 14 repositories became abandoned and 8 were
 archived; abandonment among eligible repositories held at 26.4%, repositories
 with no licence file held at 9.5%, licences GitHub cannot identify held at
 8.3%, and 9 slices each returned one result fewer than `total_count`.
+
+## 2026-12-30
+
+The 03:23 UTC slot did not fire for a fourteenth day running: by 08:13 UTC no
+run had started for 2026-12-30 (the two scheduled runs on 2026-12-29 were
+created at 11:20 and 17:24 UTC), so the census was dispatched by hand (run
+52709722864) and this note reads the 2026-12-29 snapshot, taken at 09:59 UTC.
+The index reached 62,940 repositories, net +416, with 477 arrivals and 61
+departures over about 24.0 hours and `churn.scope_changed` false; 227 of the
+arrivals were created in the last 30 days, and 24 of the departures reappear
+among the arrivals under another name by the same creation-date and
+description match. No departure had more than 500 stars, and the largest
+arrival, `Redocly/redoc` (26,084), was created in 2015, so it is new to the
+index and not a new project. Another 18 repositories became abandoned and 13
+were archived; abandonment among eligible repositories fell to 26.3% from
+26.4%, repositories with no licence file held at 9.5%, licences GitHub cannot
+identify held at 8.3%, and 9 slices each returned one result fewer than
+`total_count`.
