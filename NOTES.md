@@ -822,3 +822,21 @@ were archived; abandonment among eligible repositories fell to 26.3% from
 26.4%, repositories with no licence file held at 9.5%, licences GitHub cannot
 identify held at 8.3%, and 9 slices each returned one result fewer than
 `total_count`.
+
+## 2026-12-31
+
+The 03:23 UTC slot did not fire for a fifteenth day running: by 08:13 UTC no
+run had started for 2026-12-31 (the two scheduled runs on 2026-12-30 were
+created at 10:56 and 17:08 UTC), so the census was dispatched by hand (run
+52929489113) and this note reads the 2026-12-30 snapshot, taken at 10:01 UTC.
+The index reached 63,350 repositories, net +410, with 494 arrivals and 84
+departures over about 24.0 hours and `churn.scope_changed` false; 239 of the
+arrivals were created in the last 30 days, and 23 of the departures reappear
+among the arrivals under another name by the same creation-date and
+description match, the largest being `JetBrains/thinkrail` (8,647 stars), now
+`thinkrail/thinkrail`; the largest departure without such a match is
+`notinferred/keypaste` (2,855). Another 15 repositories became abandoned and 9
+were archived; abandonment among eligible repositories held at 26.3%, repositories
+with no licence file fell to 9.4% from 9.5% while their count rose to 5,974
+from 5,957, licences GitHub cannot identify held at 8.3%, and 10 slices each
+returned one result fewer than `total_count`.
