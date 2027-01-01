@@ -840,3 +840,20 @@ were archived; abandonment among eligible repositories held at 26.3%, repositori
 with no licence file fell to 9.4% from 9.5% while their count rose to 5,974
 from 5,957, licences GitHub cannot identify held at 8.3%, and 10 slices each
 returned one result fewer than `total_count`.
+
+## 2027-01-01
+
+The 03:23 UTC slot did not fire for a sixteenth day running: by 08:13 UTC no
+run had started for 2027-01-01 (the two scheduled runs on 2026-12-31 were
+created at 11:16 and 17:21 UTC), so the census was dispatched by hand (run
+53111609017) and this note reads the 2026-12-31 snapshot, taken at 09:57 UTC.
+The index reached 63,717 repositories, net +367, with 450 arrivals and 83
+departures over about 23.9 hours and `churn.scope_changed` false; 198 of the
+arrivals were created in the last 30 days. Of the departures, 28 reappear
+among the arrivals under another name by the same creation-date and
+description match, the largest being `isair/jarvis` (2,538 stars), now
+`ilyssa-software/jarvis`, and no other departure had more than 712 stars.
+Another 15 repositories became abandoned and 8 were archived; abandonment
+among eligible repositories held at 26.3%, repositories with no licence file
+held at 9.4%, licences GitHub cannot identify held at 8.3%, and 10 slices each
+returned one result fewer than `total_count`.
