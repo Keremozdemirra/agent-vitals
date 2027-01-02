@@ -857,3 +857,22 @@ Another 15 repositories became abandoned and 8 were archived; abandonment
 among eligible repositories held at 26.3%, repositories with no licence file
 held at 9.4%, licences GitHub cannot identify held at 8.3%, and 10 slices each
 returned one result fewer than `total_count`.
+
+## 2027-01-02
+
+The 03:23 UTC slot did not fire for a seventeenth day running: by 08:12 UTC no
+run had started for 2027-01-02 (the two scheduled runs on 2027-01-01 were
+created at 11:27 and 17:36 UTC), so the census was dispatched by hand (run
+53270695968) and this note reads the 2027-01-01 snapshot, taken at 09:56 UTC.
+The index reached 63,996 repositories, net +279, with 339 arrivals and 60
+departures over about 24.0 hours and `churn.scope_changed` false, but
+repositories pushed within 30 days fell to 32,428 from 32,434, the first fall
+in that count since 2026-12-10, as 416 moved from active to slowing. Of the
+arrivals, 154 were created in the last 30 days. Of the departures, 20 reappear
+among the arrivals under another name by the same creation-date and
+description match; the largest departure without such a match is
+`bytedance/UI-TARS-desktop` (39,588 stars). Another 10 repositories became
+abandoned and 10 were archived; abandonment among eligible repositories fell
+to 26.1% from 26.3%, repositories with no licence file held at 9.4%, licences
+GitHub cannot identify held at 8.3%, and 6 slices each returned one result
+fewer than `total_count`.
